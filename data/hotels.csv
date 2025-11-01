@@ -1,0 +1,11 @@
+hotel_id,name,city,neighborhood,base_price_per_night,rating,amenities,themes,distance_km_from_center,review_summary
+1,Tranquil Bay Suites,Goa,Baga,7200,4.6,"wifi,pool,spa,breakfast,beachfront","relaxation,couples,beach",1.2,"Calm beachfront stay with private sunset deck"
+2,Zenith Business Hotel,Bengaluru,Whitefield,5800,4.4,"wifi,gym,breakfast,airport_shuttle,meeting_rooms","business,tech,conference",8.5,"Strong WiFi and 24x7 workspace for business travellers"
+3,Lotus Heritage Palace,Jaipur,Pink City,9300,4.8,"wifi,spa,heritage_dining,breakfast,cultural_show","heritage,luxury,couples",0.5,"Royal haveli vibe with curated cultural evenings"
+4,FamilyNest Resort,Goa,Calangute,6100,4.3,"wifi,pool,kids_club,breakfast,play_area","family,kids,beach",2.1,"Great for kids, shallow pool and indoor play zone"
+5,MetroLink Executive Suites,Hyderabad,Hitech City,5400,4.5,"wifi,gym,kitchenette,breakfast,parking","business,long_stay,tech",1.0,"Walk to offices in Hitech City, ideal for longer stays"
+6,Skyline View Residency,Mumbai,Bandra,11800,4.7,"wifi,rooftop_bar,breakfast,gym,airport_shuttle","nightlife,foodie,luxury",3.2,"Insane skyline view, great nightlife access"
+7,Serene Valley Retreat,Manali,Old Manali,4800,4.4,"wifi,bonfire,breakfast,mountain_view,trek_desk","nature,relaxation,adventure",1.8,"Quiet valley-facing rooms with bonfire nights"
+8,AeroLink Transit Inn,Hyderabad,Shamshabad,3900,4.1,"wifi,airport_shuttle,breakfast,24h_checkin","transit,budget,overnight",0.8,"Perfect for short overnight stays near airport"
+9,Executive Green Residency,Bengaluru,HSR Layout,5200,4.2,"wifi,kitchenette,gym,breakfast,laundry","business,long_stay,solo",6.0,"Clean, practical, walkable food options"
+10,Riverfront Horizon Spa Resort,Kerala,Alleppey,10400,4.9,"wifi,ayurvedic_spa,breakfast,houseboat,dinner","wellness,couples,waterfront",2.5,"Houseboat dinner cruise and authentic Kerala spa"
